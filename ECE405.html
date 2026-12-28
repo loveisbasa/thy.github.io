@@ -37,7 +37,9 @@
 <p><a href="teaching\/ECE405_Syllabus.pdf" target=&ldquo;blank&rdquo;>[Course Syllabus]</a>
 </p>
 <h2>Outline</h2>
-<p>Language models are the core of modern AI systems. In this course, students build one from scratch. Following <a href="https://cs336.stanford.edu/" target=&ldquo;blank&rdquo;>Stanford CS336: Language Modeling from Scratch</a> and the <a href="https://igormolybog.github.io/ece405_sprg2026.html" target=&ldquo;blank&rdquo;>previous offering of ECE405</a> by Prof. Igor Molybog, we go through the full pipeline of a language model: tokenization, Transformer architecture and training, GPU systems and kernels, distributed training, scaling laws, data collection and filtering, inference, evaluation, and post-training (supervised fine-tuning, preference alignment, and reinforcement learning for reasoning). <b>Aim:</b> for students to gain the engineering ability to reproduce results from AI papers. The course is implementation-heavy: four large coding assignments run on GPU clusters.
+<p>Language models are the core of modern AI systems. In this course, students build one from scratch. Following <a href="https://cs336.stanford.edu/" target=&ldquo;blank&rdquo;>Stanford CS336: Language Modeling from Scratch</a>, we go through the full pipeline of a language model: tokenization, Transformer architecture and training, GPU systems and kernels, distributed training, scaling laws, data collection and filtering, inference, evaluation, and post-training (supervised fine-tuning, preference alignment, and reinforcement learning for reasoning).
+</p>
+<p><b>Aim:</b> for students to gain the engineering ability to reproduce results from AI papers. The course is implementation-heavy: four large coding assignments run on GPU clusters.
 </p>
 <h3>Prerequisites</h3>
 <p>Linear algebra, calculus, probability & statistics, and basic machine learning. A solid coding background is required: Python, PyTorch, bash, and git.
@@ -75,12 +77,12 @@
 </li>
 </ul>
 <h2>Assignments</h2>
-<p>Homework is adapted from the <a href="https://cs336.stanford.edu/" target=&ldquo;blank&rdquo;>Stanford CS336</a> handouts and due at 11:59 PM HST on the date listed. Submit on <a href="https://lamaku.hawaii.edu/d2l/login" target=&ldquo;blank&rdquo;>Lamaku</a>.
+<p>Assignments are adapted from the <a href="https://cs336.stanford.edu/" target=&ldquo;blank&rdquo;>Stanford CS336</a> handouts and due at 11:59 PM HST on the date listed. Submit on <a href="https://lamaku.hawaii.edu/d2l/login" target=&ldquo;blank&rdquo;>Lamaku</a>.
 </p>
 <table id="assignments">
-<tr class="r1"><td class="c1"><b>Homework</b> </td><td class="c2"> <b>Topic</b> </td><td class="c3"> <b>Released</b> </td><td class="c4"> <b>Due</b> </td></tr>
-<tr class="r2"><td class="c1"><a href="teaching/ECE405_HW1.pdf" target=&ldquo;blank&rdquo;>HW1: Byte-Pair Tokenizer</a> </td><td class="c2"> Unicode & UTF-8; training a byte-level BPE tokenizer </td><td class="c3"> Jan 11 </td><td class="c4"> Jan 25 </td></tr>
-<tr class="r3"><td class="c1"><a href="teaching/ECE405_HW2.pdf" target=&ldquo;blank&rdquo;>HW2: Transformer Architecture</a> </td><td class="c2"> Embedding, normalization, attention, and feed-forward layers of a decoder-only Transformer </td><td class="c3"> TBA </td><td class="c4"> TBA
+<tr class="r1"><td class="c1"><b>Assignment</b> </td><td class="c2"> <b>Topic</b> </td><td class="c3"> <b>Released</b> </td><td class="c4"> <b>Due</b> </td></tr>
+<tr class="r2"><td class="c1"><a href="teaching/ECE405_HW1.pdf" target=&ldquo;blank&rdquo;>Assignment 1: BPE</a> </td><td class="c2"> Unicode & UTF-8; training a byte-level BPE tokenizer </td><td class="c3"> Jan 11 </td><td class="c4"> Jan 25 </td></tr>
+<tr class="r3"><td class="c1"><a href="teaching/ECE405_HW2.pdf" target=&ldquo;blank&rdquo;>Assignment 2: Transformer Architecture</a> </td><td class="c2"> Embedding, normalization, attention, and feed-forward layers of a decoder-only Transformer </td><td class="c3"> TBA </td><td class="c4"> TBA
 </td></tr></table>
 <h3>Compute</h3>
 <p>Assignments need GPUs. Onboarding is in Weeks 1–2. Debug on CPU first and start early, because queues are long right before deadlines.
@@ -110,9 +112,9 @@
 </p>
 <table id="schedule">
 <tr class="r1"><td class="c1"><b>Lecture</b> </td><td class="c2"> <b>Date</b> </td><td class="c3"> <b>Topic</b> </td></tr>
-<tr class="r2"><td class="c1">01.01 </td><td class="c2"> Mon Jan 11 </td><td class="c3"> Introduction </td></tr>
-<tr class="r3"><td class="c1">01.02 </td><td class="c2"> Wed Jan 13 </td><td class="c3"> Byte-Pair Tokenizer </td></tr>
-<tr class="r4"><td class="c1">01.03 </td><td class="c2"> Fri Jan 15 </td><td class="c3"> Next-Token Prediction </td></tr>
+<tr class="r2"><td class="c1">01.01 </td><td class="c2"> Mon Jan 11 </td><td class="c3"> <a href="teaching/ECE405_Lecture_01.1.pdf" target=&ldquo;blank&rdquo;>Introduction</a> </td></tr>
+<tr class="r3"><td class="c1">01.02 </td><td class="c2"> Wed Jan 13 </td><td class="c3"> <a href="teaching/ECE405_Lecture_01.2.pdf" target=&ldquo;blank&rdquo;>Byte-Pair Tokenizer</a> </td></tr>
+<tr class="r4"><td class="c1">01.03 </td><td class="c2"> Fri Jan 15 </td><td class="c3"> <a href="teaching/ECE405_Lecture_01.3.pdf" target=&ldquo;blank&rdquo;>Next-Token Prediction</a> </td></tr>
 <tr class="r5"><td class="c1">Week 2 </td><td class="c2"> Jan 18 – 22 </td><td class="c3"> PyTorch tensors, einops; resource accounting (FLOPs, memory). <b>Jan 18: MLK Day (No Class)</b> </td></tr>
 <tr class="r6"><td class="c1">Week 3 </td><td class="c2"> Jan 25 – 29 </td><td class="c3"> Transformer architecture & hyperparameters </td></tr>
 <tr class="r7"><td class="c1">Week 4 </td><td class="c2"> Feb 1 – 5 </td><td class="c3"> Attention alternatives; mixture of experts </td></tr>
@@ -132,7 +134,7 @@
 </td></tr></table>
 <div id="footer">
 <div id="footer-text">
-Page generated 2026-12-28 11:46:01 HST, by <a href="https://github.com/wsshin/jemdoc_mathjax" target="blank">jemdoc+MathJax</a>.
+Page generated 2026-12-28 11:50:18 HST, by <a href="https://github.com/wsshin/jemdoc_mathjax" target="blank">jemdoc+MathJax</a>.
 </div>
 </div>
 </td>
