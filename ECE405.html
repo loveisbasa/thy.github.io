@@ -44,20 +44,15 @@
 </p>
 <h3>Grading</h3>
 <ul>
-<li><p>Assignment 1 (Basics): 25%
+<li><p>Homework: 80%
 </p>
 </li>
-<li><p>Assignment 2 (Systems & Scaling): 25%
-</p>
-</li>
-<li><p>Assignment 3 (Data): 25%
-</p>
-</li>
-<li><p>Assignment 4 (Alignment & Reasoning RL): 25%
-No exams. Letter grades follow the UH Mānoa plus/minus scale (see the syllabus).
+<li><p>In-lecture random quizzes: 20%
 </p>
 </li>
 </ul>
+<p>No exams. Letter grades follow the UH Mānoa plus/minus scale (see the syllabus).
+</p>
 <h3>Course Policies</h3>
 <ul>
 <li><p><b>Late Days:</b> 5 late days for the semester, at most 3 per assignment. Each late day extends a deadline by 24 hours.
@@ -80,14 +75,12 @@ No exams. Letter grades follow the UH Mānoa plus/minus scale (see the syllabus)
 </li>
 </ul>
 <h2>Assignments</h2>
-<p>Assignments are adapted from the <a href="https://cs336.stanford.edu/" target=&ldquo;blank&rdquo;>Stanford CS336</a> handouts and due Fridays at 11:59 PM HST unless noted. Submit on <a href="https://lamaku.hawaii.edu/d2l/login" target=&ldquo;blank&rdquo;>Lamaku</a>.
+<p>Homework is adapted from the <a href="https://cs336.stanford.edu/" target=&ldquo;blank&rdquo;>Stanford CS336</a> handouts and due at 11:59 PM HST on the date listed. Submit on <a href="https://lamaku.hawaii.edu/d2l/login" target=&ldquo;blank&rdquo;>Lamaku</a>.
 </p>
 <table id="assignments">
-<tr class="r1"><td class="c1"><b>Assignment</b> </td><td class="c2"> <b>Topic</b> </td><td class="c3"> <b>Released</b> </td><td class="c4"> <b>Due</b> </td></tr>
-<tr class="r2"><td class="c1">A1: Basics </td><td class="c2"> BPE tokenizer, Transformer LM, AdamW; train on TinyStories / OpenWebText </td><td class="c3"> Jan 11 </td><td class="c4"> Feb 12 </td></tr>
-<tr class="r3"><td class="c1">A2: Systems & Scaling </td><td class="c2"> Profiling, FlashAttention-2 in Triton, distributed data-parallel training, scaling laws </td><td class="c3"> Feb 12 </td><td class="c4"> Mar 12 </td></tr>
-<tr class="r4"><td class="c1">A3: Data </td><td class="c2"> Common Crawl to pretraining data: extraction, filtering, deduplication </td><td class="c3"> Mar 12 </td><td class="c4"> Apr 9 </td></tr>
-<tr class="r5"><td class="c1">A4: Alignment & Reasoning RL </td><td class="c2"> SFT, expert iteration, GRPO for math reasoning; optional DPO </td><td class="c3"> Apr 9 </td><td class="c4"> May 5 (Wed)
+<tr class="r1"><td class="c1"><b>Homework</b> </td><td class="c2"> <b>Topic</b> </td><td class="c3"> <b>Released</b> </td><td class="c4"> <b>Due</b> </td></tr>
+<tr class="r2"><td class="c1"><a href="teaching/ECE405_HW1.pdf" target=&ldquo;blank&rdquo;>HW1: Byte-Pair Tokenizer</a> </td><td class="c2"> Unicode & UTF-8; training a byte-level BPE tokenizer </td><td class="c3"> Jan 11 </td><td class="c4"> Jan 25 </td></tr>
+<tr class="r3"><td class="c1"><a href="teaching/ECE405_HW2.pdf" target=&ldquo;blank&rdquo;>HW2: Transformer Architecture</a> </td><td class="c2"> Embedding, normalization, attention, and feed-forward layers of a decoder-only Transformer </td><td class="c3"> TBA </td><td class="c4"> TBA
 </td></tr></table>
 <h3>Compute</h3>
 <p>Assignments need GPUs. Onboarding is in Weeks 1–2. Debug on CPU first and start early, because queues are long right before deadlines.
@@ -116,28 +109,30 @@ No exams. Letter grades follow the UH Mānoa plus/minus scale (see the syllabus)
 <p>University holidays are marked below. This schedule is a draft and may be adjusted as the semester progresses.
 </p>
 <table id="schedule">
-<tr class="r1"><td class="c1"><b>Week</b> </td><td class="c2"> <b>Dates</b> </td><td class="c3"> <b>Topics</b> </td><td class="c4"> <b>Coursework</b> </td></tr>
-<tr class="r2"><td class="c1">Week 1 </td><td class="c2"> Jan 11 – 15 </td><td class="c3"> Course overview; language modeling; tokenization (byte-pair encoding) </td><td class="c4"> A1 (Basics) released; Koa onboarding </td></tr>
-<tr class="r3"><td class="c1">Week 2 </td><td class="c2"> Jan 18 – 22 </td><td class="c3"> PyTorch tensors, einops; resource accounting (FLOPs, memory). <b>Jan 18: MLK Day (No Class)</b> </td><td class="c4"> </td></tr>
-<tr class="r4"><td class="c1">Week 3 </td><td class="c2"> Jan 25 – 29 </td><td class="c3"> Transformer architecture & hyperparameters </td><td class="c4"> </td></tr>
-<tr class="r5"><td class="c1">Week 4 </td><td class="c2"> Feb 1 – 5 </td><td class="c3"> Attention alternatives; mixture of experts </td><td class="c4"> </td></tr>
-<tr class="r6"><td class="c1">Week 5 </td><td class="c2"> Feb 8 – 12 </td><td class="c3"> GPUs & TPUs; memory hierarchy; benchmarking & profiling </td><td class="c4"> A1 due Fri Feb 12; A2 (Systems & Scaling) released </td></tr>
-<tr class="r7"><td class="c1">Week 6 </td><td class="c2"> Feb 15 – 19 </td><td class="c3"> Kernels & Triton; FlashAttention. <b>Feb 15: Presidents&rsquo; Day (No Class)</b> </td><td class="c4"> </td></tr>
-<tr class="r8"><td class="c1">Week 7 </td><td class="c2"> Feb 22 – 26 </td><td class="c3"> Parallelism I: data parallelism, ZeRO / FSDP </td><td class="c4"> </td></tr>
-<tr class="r9"><td class="c1">Week 8 </td><td class="c2"> Mar 1 – 5 </td><td class="c3"> Parallelism II: tensor, pipeline, sequence / context parallelism </td><td class="c4"> </td></tr>
-<tr class="r10"><td class="c1">Week 9 </td><td class="c2"> Mar 8 – 12 </td><td class="c3"> Scaling laws (Chinchilla, compute-optimal training, muP) </td><td class="c4"> A2 due Fri Mar 12; A3 (Data) released </td></tr>
-<tr class="r11"><td class="c1">— </td><td class="c2"> <b>Mar 15 – 19</b> </td><td class="c3"> <b>Spring Recess (No Class)</b> </td><td class="c4"> </td></tr>
-<tr class="r12"><td class="c1">Week 10 </td><td class="c2"> Mar 22 – 26 </td><td class="c3"> Data I: sources, Common Crawl, text extraction. <b>Mar 26: Kūhiō Day / Good Friday (No Class)</b> </td><td class="c4"> </td></tr>
-<tr class="r13"><td class="c1">Week 11 </td><td class="c2"> Mar 29 – Apr 2 </td><td class="c3"> Data II: quality filtering, deduplication, data mixing, synthetic data </td><td class="c4"> </td></tr>
-<tr class="r14"><td class="c1">Week 12 </td><td class="c2"> Apr 5 – 9 </td><td class="c3"> Post-training I: supervised fine-tuning; RLHF; preference optimization (PPO, DPO) </td><td class="c4"> A3 due Fri Apr 9; A4 (Alignment & Reasoning RL) released </td></tr>
-<tr class="r15"><td class="c1">Week 13 </td><td class="c2"> Apr 12 – 16 </td><td class="c3"> Post-training II: RL with verifiable rewards (GRPO); reasoning models </td><td class="c4"> </td></tr>
-<tr class="r16"><td class="c1">Week 14 </td><td class="c2"> Apr 19 – 23 </td><td class="c3"> Inference: KV caching, quantization, speculative decoding, serving (vLLM) </td><td class="c4"> </td></tr>
-<tr class="r17"><td class="c1">Week 15 </td><td class="c2"> Apr 26 – 30 </td><td class="c3"> Evaluation: benchmarks & metrics; agents and tool use </td><td class="c4"> </td></tr>
-<tr class="r18"><td class="c1">Week 16 </td><td class="c2"> May 3 – 5 </td><td class="c3"> Alignment & multimodality; course wrap-up </td><td class="c4"> A4 due Wed May 5
+<tr class="r1"><td class="c1"><b>Lecture</b> </td><td class="c2"> <b>Date</b> </td><td class="c3"> <b>Topic</b> </td></tr>
+<tr class="r2"><td class="c1">01.01 </td><td class="c2"> Mon Jan 11 </td><td class="c3"> Introduction </td></tr>
+<tr class="r3"><td class="c1">01.02 </td><td class="c2"> Wed Jan 13 </td><td class="c3"> Byte-Pair Tokenizer </td></tr>
+<tr class="r4"><td class="c1">01.03 </td><td class="c2"> Fri Jan 15 </td><td class="c3"> Next-Token Prediction </td></tr>
+<tr class="r5"><td class="c1">Week 2 </td><td class="c2"> Jan 18 – 22 </td><td class="c3"> PyTorch tensors, einops; resource accounting (FLOPs, memory). <b>Jan 18: MLK Day (No Class)</b> </td></tr>
+<tr class="r6"><td class="c1">Week 3 </td><td class="c2"> Jan 25 – 29 </td><td class="c3"> Transformer architecture & hyperparameters </td></tr>
+<tr class="r7"><td class="c1">Week 4 </td><td class="c2"> Feb 1 – 5 </td><td class="c3"> Attention alternatives; mixture of experts </td></tr>
+<tr class="r8"><td class="c1">Week 5 </td><td class="c2"> Feb 8 – 12 </td><td class="c3"> GPUs & TPUs; memory hierarchy; benchmarking & profiling </td></tr>
+<tr class="r9"><td class="c1">Week 6 </td><td class="c2"> Feb 15 – 19 </td><td class="c3"> Kernels & Triton; FlashAttention. <b>Feb 15: Presidents&rsquo; Day (No Class)</b> </td></tr>
+<tr class="r10"><td class="c1">Week 7 </td><td class="c2"> Feb 22 – 26 </td><td class="c3"> Parallelism I: data parallelism, ZeRO / FSDP </td></tr>
+<tr class="r11"><td class="c1">Week 8 </td><td class="c2"> Mar 1 – 5 </td><td class="c3"> Parallelism II: tensor, pipeline, sequence / context parallelism </td></tr>
+<tr class="r12"><td class="c1">Week 9 </td><td class="c2"> Mar 8 – 12 </td><td class="c3"> Scaling laws (Chinchilla, compute-optimal training, muP) </td></tr>
+<tr class="r13"><td class="c1">— </td><td class="c2"> <b>Mar 15 – 19</b> </td><td class="c3"> <b>Spring Recess (No Class)</b> </td></tr>
+<tr class="r14"><td class="c1">Week 10 </td><td class="c2"> Mar 22 – 26 </td><td class="c3"> Data I: sources, Common Crawl, text extraction. <b>Mar 26: Kūhiō Day / Good Friday (No Class)</b> </td></tr>
+<tr class="r15"><td class="c1">Week 11 </td><td class="c2"> Mar 29 – Apr 2 </td><td class="c3"> Data II: quality filtering, deduplication, data mixing, synthetic data </td></tr>
+<tr class="r16"><td class="c1">Week 12 </td><td class="c2"> Apr 5 – 9 </td><td class="c3"> Post-training I: supervised fine-tuning; RLHF; preference optimization (PPO, DPO) </td></tr>
+<tr class="r17"><td class="c1">Week 13 </td><td class="c2"> Apr 12 – 16 </td><td class="c3"> Post-training II: RL with verifiable rewards (GRPO); reasoning models </td></tr>
+<tr class="r18"><td class="c1">Week 14 </td><td class="c2"> Apr 19 – 23 </td><td class="c3"> Inference: KV caching, quantization, speculative decoding, serving (vLLM) </td></tr>
+<tr class="r19"><td class="c1">Week 15 </td><td class="c2"> Apr 26 – 30 </td><td class="c3"> Evaluation: benchmarks & metrics; agents and tool use </td></tr>
+<tr class="r20"><td class="c1">Week 16 </td><td class="c2"> May 3 – 5 </td><td class="c3"> Alignment & multimodality; course wrap-up
 </td></tr></table>
 <div id="footer">
 <div id="footer-text">
-Page generated 2026-12-02 23:48:23 HST, by <a href="https://github.com/wsshin/jemdoc_mathjax" target="blank">jemdoc+MathJax</a>.
+Page generated 2026-12-28 11:46:01 HST, by <a href="https://github.com/wsshin/jemdoc_mathjax" target="blank">jemdoc+MathJax</a>.
 </div>
 </div>
 </td>
